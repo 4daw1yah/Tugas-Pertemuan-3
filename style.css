@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #7f9ad4;
+}
+
+.navigasi {
+  background-color: #bacbef;
+  width: 100%;
+  height: 70px;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.logo {
+  float: left;
+  padding-top: 20px;
+  padding-left: 30px;
+}
+
+.menu {
+  float: right;
+  padding-top: 27px;
+  padding-right: 30px;
+}
+
+.menu ul li {
+  list-style: none;
+  display: inline-block;
+  margin-right: 50px;
+}
+
+.menu ul li a {
+  text-decoration: none;
+  color: aliceblue;
+  font-weight: bold;
+}
+
+.menu ul li a:hover {
+  color: #3b5999;
+  font-style: italic;
+}
+
+.banner {
+  background-color: #3b5999;
+  height: 600px;
+  text-align: center;
+  color: white;
+  padding-top: 120px;
+}
+
+.banner img {
+  border-radius: 50%;
+  height: 200px;
+  border: 6px solid white;
+}
+
+.banner h1 {
+  margin: 20px 0 10px;
+}
+
+.banner button {
+  margin-top: 40px;
+  padding: 10px;
+  width: 300px;
+  border-radius: 50px;
+  border: none;
+  color: black;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.banner button:hover {
+  background-color: #3b5999;
+  border: 1px solid white;
+  color: white;
+}
+
+.judul-section {
+  text-align: center;
+  margin: 60px 0 30px;
+  color: #333;
+}
+
+.box-pendidikan,
+.box-softskill {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto 60px;
+  color: #4d4d4d;
+  text-align: center;
+}
+
+.box-kiri,
+.box-tengah,
+.box-kanan {
+  width: 300px;
+  min-height: 320px;
+  background-color: #f0f0f0;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.box-kiri img,
+.box-tengah img,
+.box-kanan img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.box-kiri:hover,
+.box-tengah:hover,
+.box-kanan:hover {
+  background-color: #3b5999;
+  color: white;
+}
+
+.box-kontak {
+  text-align: center;
+  color: #4d4d4d;
+  margin: 60px 0;
+  padding: 20px;
+}
+
+.box-kontak img {
+  width: 100px;
+  margin: 15px 0;
+}
+
+.footer {
+  background-color: #3b5999;
+  width: 100%;
+  text-align: center;
+  height: 50px;
+  color: white;
+  padding-top: 15px;
+  margin-top: 50px;
+}
